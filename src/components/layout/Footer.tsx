@@ -1,32 +1,45 @@
 const Footer = () => {
   return (
-    <footer className="py-12 px-6 border-t border-border bg-surface-subtle">
+    <footer className="py-16 px-6 border-t border-border bg-surface-subtle">
       <div className="max-w-6xl mx-auto">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-          {/* Logo */}
-          <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-foreground flex items-center justify-center">
-              <span className="text-background font-semibold text-sm">PQ</span>
+        <div className="grid md:grid-cols-4 gap-12 mb-12">
+          <div className="md:col-span-2">
+            <div className="flex items-center gap-2.5 mb-4">
+              <div className="w-9 h-9 rounded-xl bg-foreground flex items-center justify-center">
+                <span className="text-background font-bold text-sm">PQ</span>
+              </div>
+              <span className="font-semibold text-lg text-foreground tracking-tight">PropQuery</span>
             </div>
-            <span className="font-semibold text-foreground">PropQuery</span>
+            <p className="text-body text-muted-foreground max-w-sm">
+              An AI decision engine helping serious buyers find the right home in Delhi-NCR.
+            </p>
           </div>
 
-          {/* Links */}
-          <nav className="flex items-center gap-6">
-            <a href="#" className="text-body-sm text-muted-foreground hover:text-foreground transition-colors">
-              About
-            </a>
-            <a href="#" className="text-body-sm text-muted-foreground hover:text-foreground transition-colors">
-              Privacy
-            </a>
-            <a href="#" className="text-body-sm text-muted-foreground hover:text-foreground transition-colors">
-              Terms
-            </a>
-          </nav>
+          <div>
+            <p className="text-caption uppercase tracking-wider text-muted-foreground mb-4">Product</p>
+            <nav className="space-y-3">
+              <a href="#" className="block text-body text-foreground hover:text-primary transition-colors">How It Works</a>
+              <a href="#" className="block text-body text-foreground hover:text-primary transition-colors">Pricing</a>
+              <a href="#" className="block text-body text-foreground hover:text-primary transition-colors">FAQ</a>
+            </nav>
+          </div>
 
-          {/* Copyright */}
-          <p className="text-body-sm text-text-tertiary">
+          <div>
+            <p className="text-caption uppercase tracking-wider text-muted-foreground mb-4">Company</p>
+            <nav className="space-y-3">
+              <a href="#" className="block text-body text-foreground hover:text-primary transition-colors">About</a>
+              <a href="#" className="block text-body text-foreground hover:text-primary transition-colors">Privacy</a>
+              <a href="#" className="block text-body text-foreground hover:text-primary transition-colors">Terms</a>
+            </nav>
+          </div>
+        </div>
+
+        <div className="pt-8 border-t border-border flex flex-col md:flex-row items-center justify-between gap-4">
+          <p className="text-body-sm text-muted-foreground">
             © 2024 PropQuery. All rights reserved.
+          </p>
+          <p className="text-body-sm text-muted-foreground">
+            Made with conviction in Bangalore.
           </p>
         </div>
       </div>
